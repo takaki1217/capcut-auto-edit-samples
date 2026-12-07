@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.mov
+# クライアントのロゴはツールの動作に必要なので含める
+!clients/*/logo.png
+!clients/*/logo_white.png

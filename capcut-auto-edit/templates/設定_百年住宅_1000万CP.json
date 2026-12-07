@@ -1,0 +1,132 @@
+{
+ "BRAND": {
+  "theme": "newyear",
+  "script": "Happy New Year Campaign",
+  "script_color": [
+   176,
+   128,
+   40
+  ],
+  "orange": [
+   206,
+   40,
+   34
+  ],
+  "orange_top": [
+   236,
+   72,
+   44
+  ],
+  "orange_bot": [
+   184,
+   22,
+   22
+  ],
+  "ribbon_top": [
+   216,
+   48,
+   40
+  ],
+  "ribbon_bot": [
+   170,
+   20,
+   24
+  ],
+  "gold": [
+   200,
+   156,
+   60
+  ],
+  "blue": [
+   170,
+   24,
+   28
+  ],
+  "ink": [
+   44,
+   30,
+   22
+  ],
+  "num_stroke": [
+   255,
+   255,
+   255
+  ]
+ },
+ "CTA": {
+  "lead": "＼ 新春キャンペーン ／",
+  "handle": "@hyakunen100",
+  "save": "気になったら保存！",
+  "badge": "鉄筋コンクリート持家着工棟数 13年連続No.1*",
+  "badge_note": "*2024年度住宅産業研究所調べランキングより"
+ },
+ "BGM": {
+  "volume": 0.45,
+  "duck": 0.55,
+  "file": "BGM/鈴色日和_かずち.mp3",
+  "file_at": 0.0
+ },
+ "SE": {
+  "files": {
+   "open": "効果音/koto-glissando1.mp3",
+   "don": "効果音/drum-japanese1.mp3",
+   "shine": "効果音/kira2.mp3",
+   "cta": "効果音/bell1.mp3",
+   "pon": "効果音/kotsudumi1.mp3"
+  },
+  "map": {
+   "pop": "pon",
+   "jan": "don",
+   "kira": "shine"
+  },
+  "vol": {
+   "open": 0.4,
+   "don": 0.34,
+   "shine": 0.24,
+   "cta": 0.3,
+   "pon": 0.26
+  }
+ },
+ "VOICE": {
+  "aivis_speaker": 2110072448,
+  "aivis_speed": 1.12,
+  "aivis_intonation": 1.15,
+  "aivis_pitch": 0.0
+ },
+ "DICT": {
+  "千万円": [
+   "センマンエン",
+   3
+  ],
+  "五百万円": [
+   "ゴヒャクマンエン",
+   4
+  ],
+  "二百万円": [
+   "ニヒャクマンエン",
+   4
+  ],
+  "抽選": [
+   "チュウセン",
+   0
+  ],
+  "対象": [
+   "タイショウ",
+   0
+  ],
+  "一等": [
+   "イットウ",
+   0
+  ],
+  "二等": [
+   "ニトウ",
+   0
+  ]
+ },
+ "FLAT_WORDS": [
+  "チュウセン",
+  "タイショウ",
+  "イットウ",
+  "ニトウ"
+ ]
+}

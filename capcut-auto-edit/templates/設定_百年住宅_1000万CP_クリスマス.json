@@ -1,0 +1,144 @@
+{
+ "BRAND": {
+  "theme": "christmas",
+  "script": "Merry Christmas Campaign",
+  "script_color": [
+   184,
+   28,
+   36
+  ],
+  "orange": [
+   196,
+   30,
+   38
+  ],
+  "orange_top": [
+   226,
+   58,
+   52
+  ],
+  "orange_bot": [
+   168,
+   18,
+   26
+  ],
+  "ribbon_top": [
+   204,
+   36,
+   44
+  ],
+  "ribbon_bot": [
+   150,
+   16,
+   26
+  ],
+  "gold": [
+   202,
+   160,
+   64
+  ],
+  "blue": [
+   24,
+   104,
+   60
+  ],
+  "ink": [
+   44,
+   30,
+   22
+  ],
+  "num_stroke": [
+   255,
+   255,
+   255
+  ],
+  "snow": true
+ },
+ "CTA": {
+  "lead": "＼ Merry Christmas ／",
+  "handle": "@hyakunen100",
+  "save": "気になったら保存！",
+  "badge": "鉄筋コンクリート持家着工棟数 13年連続No.1*",
+  "badge_note": "*2024年度住宅産業研究所調べランキングより"
+ },
+ "BGM": {
+  "volume": 0.55,
+  "duck": 0.55,
+  "file": "BGM/昼下がり気分_オルゴール_KK.mp3",
+  "file_at": 0.0
+ },
+ "SE": {
+  "files": {
+   "open": "効果音/santaclaus-bell1.mp3",
+   "don": "効果音/jajean1.mp3",
+   "shine": "効果音/shine4.mp3",
+   "cta": "効果音/santaclaus-bell1.mp3",
+   "pon": "効果音/decision34.mp3"
+  },
+  "map": {
+   "pop": "pon",
+   "jan": "don",
+   "kira": "shine"
+  },
+  "vol": {
+   "open": 0.4,
+   "don": 0.34,
+   "shine": 0.28,
+   "cta": 0.32,
+   "pon": 0.26
+  },
+  "extend": {
+   "open": [
+    0.0,
+    1.3,
+    2.6
+   ]
+  }
+ },
+ "VOICE": {
+  "aivis_speaker": 2110072448,
+  "aivis_speed": 1.12,
+  "aivis_intonation": 1.15,
+  "aivis_pitch": 0.0
+ },
+ "DICT": {
+  "千万円": [
+   "センマンエン",
+   3
+  ],
+  "五百万円": [
+   "ゴヒャクマンエン",
+   4
+  ],
+  "二百万円": [
+   "ニヒャクマンエン",
+   4
+  ],
+  "抽選": [
+   "チュウセン",
+   0
+  ],
+  "対象": [
+   "タイショウ",
+   0
+  ],
+  "一等": [
+   "イットウ",
+   0
+  ],
+  "二等": [
+   "ニトウ",
+   0
+  ],
+  "メリークリスマース": [
+   "メリークリスマース",
+   6
+  ]
+ },
+ "FLAT_WORDS": [
+  "チュウセン",
+  "タイショウ",
+  "イットウ",
+  "ニトウ"
+ ]
+}

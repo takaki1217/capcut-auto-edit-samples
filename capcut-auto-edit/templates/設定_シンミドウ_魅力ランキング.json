@@ -1,0 +1,18 @@
+{
+  "THUMB": {
+    "src": "IMG_1005.MOV",
+    "at": 3.5,
+    "y": 0.5,
+    "zoom": 1.0
+  },
+  "CTA": {
+    "bg": "IMG_1005.MOV",
+    "bg_at": 7.5
+  },
+  "BGM": {
+    "volume": 0.2,
+    "duck": 0.5,
+    "file": "BGM/Morning_しゃろう.mp3",
+    "file_at": 0.0
+  }
+}
