@@ -1187,7 +1187,8 @@ def main():
 
     if NO_VOICE:
         # 声は入れないが、長さの目安として作ってある声を使う（音声エンジンは使わない）
-        nd = os.path.join(material_dir, "ナレーション")
+        # 録った声（--rec）があれば、その長さにカットを合わせる（読む速さが違っても次のカットにはみ出さない）
+        nd = REC_DIR or os.path.join(material_dir, "ナレーション")
         voices = [os.path.join(nd, f"{i + 1:02d}.wav") if (r.get("ナレーション") or "").strip()
                   and os.path.exists(os.path.join(nd, f"{i + 1:02d}.wav")) else None
                   for i, r in enumerate(rows)]
